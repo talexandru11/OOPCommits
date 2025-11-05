@@ -16,6 +16,8 @@ public:
 
 
 
-void main() {
+int main() {
+	PiesaSah piesasah;
+	piesasah.mutare();
 	return 0;
 }
